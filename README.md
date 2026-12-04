@@ -12,6 +12,8 @@ asset/liability management, net-worth growth analytics, and an admin panel.
 > `DATABASE_URL` environment variable. Tables are created automatically on first run —
 > no manual SQL ever.
 
+**Live Website:** https://financial-habit-builder-theta.vercel.app
+
 ---
 
 ## Features
@@ -108,10 +110,10 @@ curl -X POST http://localhost:3000/api/seed -H "x-seed-secret: YOUR_SEED_SECRET"
    - `JWT_SECRET` — any long random string
    - `SEED_SECRET` — any secret string you choose
 5. Click **Deploy**. Wait for the build to finish — you get a live
-   `https://your-project.vercel.app` URL. Frontend **and** backend are live together.
+   `https://financial-habit-builder-theta.vercel.app` URL. Frontend **and** backend are live together.
 6. Seed the database **once** from a terminal (the secret never goes in the URL):
    ```bash
-   curl -X POST https://your-project.vercel.app/api/seed \
+   curl -X POST https://financial-habit-builder-theta.vercel.app/api/seed \
      -H "x-seed-secret: YOUR_SEED_SECRET"
    ```
    It creates the tables (automatic), the demo account with sample data, and the
